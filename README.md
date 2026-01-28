@@ -317,15 +317,16 @@ Purpose: Track which parameters are out of range
 8. **AI Predictions** - Machine learning for yield forecasting
 
 ---
-# 👥 Group Members:
+## 👥 Group Members
 
-Name,Registration Number,Role
-Mninh Charles Kiama,ENE211-0009/2023
-Muhiri Derrick Mwangi,ENE211-0016/2023
-Odhiambo Oloo James,ENE211-0040/2024
-Jushuh Watuia Maingi,ENE211-0049/2024
-Muthee Geoffrey Kamuka,ENE211-0201/2024
-Omondi Kevin Otieno,ENE211-0049/2024
+| Name | Registration Number 
+| :--- | :--- 
+| Mninh Charles Kiama | ENE211-0009/2023 
+| Muhiri Derrick Mwangi | ENE211-0016/2023 
+| Odhiambo Oloo James | ENE211-0040/2024 
+| Jushuh Watuia Maingi | ENE211-0049/2024 
+| Muthee Geoffrey Kamuka | ENE211-0201/2024 
+| Omondi Kevin Otieno | ENE211-0049/2024 
 
 ---
 
